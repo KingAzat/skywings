@@ -1,0 +1,6 @@
+{
+  "name": "Skywings Travel",
+  "description": "Une belle application de voyage épurée, moderne et interactive avec recherche de vols directs, plan de cabine de sièges interactif, paiement sécurisé, coupon 20% et un planificateur d'itinéraire IA propulsé par Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
